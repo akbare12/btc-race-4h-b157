@@ -10,4 +10,4 @@ Bot race BTC 4 jam: Apex-Ultra V8. L1 anti-chop (range 30 bar >= 58 bps dan Kauf
 
 ## Grade-local
 
-- Grade-local: pending, commit rev1 TBD.
+- Grade-local: +$12,065680, 23 trade, win rate 9,09%, max DD 0,76%, 0 rejected, fee $2,281291 (2x fees +$9,780306). Commit c49bec8475c07780357bd205c0c4b0c87ed547d4, action_log 0823655b.
